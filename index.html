@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CCGraphics | Palakkad's Premier Design & Printing Studio</title>
+  <meta name="description"
+    content="CCGraphics is Palakkad's trusted graphic design and offset printing studio. Custom logos, brochures, flex banners, offset prints and more. Get a free quote today!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="nav-header" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" id="logo-link">
+        <div class="logo-icon">CC</div>
+        <div class="logo-text">
+          <span class="logo-main">CCGraphics</span>
+          <span class="logo-sub">Design & Print Studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active" id="nav-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#services" class="nav-link" id="nav-services">Services</a>
+        <a href="#portfolio" class="nav-link" id="nav-portfolio">Portfolio</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta" id="nav-quote-btn">Get Quote</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <button class="mobile-close" id="mobile-close" aria-label="Close Menu">&#10005;</button>
+    <a href="#home" class="mobile-link" id="mob-home">Home</a>
+    <a href="#about" class="mobile-link" id="mob-about">About</a>
+    <a href="#services" class="mobile-link" id="mob-services">Services</a>
+    <a href="#portfolio" class="mobile-link" id="mob-portfolio">Portfolio</a>
+    <a href="#contact" class="mobile-link" id="mob-contact">Contact</a>
+    <a href="#contact" class="btn btn-primary mobile-cta" id="mob-quote-btn">Get Free Quote</a>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero_bg.png" alt="CCGraphics Studio" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Palakkad's #1 Printing Studio
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        Elevate Your Brand with <span class="gradient-text">CCGraphics</span>
+      </h1>
+      <p class="hero-sub" id="hero-sub">
+        From stunning logos and brochures to flex banners and offset prints, we bring your vision to life with precision
+        and creativity. Serving Palakkad since 2010 – quality you can count on.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#contact" class="btn btn-primary btn-lg" id="hero-cta">Get a Free Quote Today!</a>
+        <a href="#services" class="btn btn-outline btn-lg" id="hero-services-link">Our Services</a>
+      </div>
+
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">2000+</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">720dpi</span>
+          <span class="stat-label">Print Resolution</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" id="hero-scroll">
+      <div class="scroll-wheel"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MARQUEE STRIP
+  ============================================================ -->
+  <div class="marquee-strip" id="marquee-strip">
+    <div class="marquee-track">
+      <span>Graphic Design</span><span class="sep">✦</span>
+      <span>Offset Printing</span><span class="sep">✦</span>
+      <span>Flex Banners</span><span class="sep">✦</span>
+      <span>Business Cards</span><span class="sep">✦</span>
+      <span>Brochures</span><span class="sep">✦</span>
+      <span>T-Shirt Printing</span><span class="sep">✦</span>
+      <span>ID Cards</span><span class="sep">✦</span>
+      <span>Vinyl Stickers</span><span class="sep">✦</span>
+      <span>Signage</span><span class="sep">✦</span>
+      <span>Packaging</span><span class="sep">✦</span>
+      <!-- Duplicate for seamless loop -->
+      <span>Graphic Design</span><span class="sep">✦</span>
+      <span>Offset Printing</span><span class="sep">✦</span>
+      <span>Flex Banners</span><span class="sep">✦</span>
+      <span>Business Cards</span><span class="sep">✦</span>
+      <span>Brochures</span><span class="sep">✦</span>
+      <span>T-Shirt Printing</span><span class="sep">✦</span>
+      <span>ID Cards</span><span class="sep">✦</span>
+      <span>Vinyl Stickers</span><span class="sep">✦</span>
+      <span>Signage</span><span class="sep">✦</span>
+      <span>Packaging</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" id="about-visual">
+          <div class="about-img-wrap">
+            <img src="images/services_bg.png" alt="CCGraphics Printing Press" class="about-img" />
+            <div class="about-img-badge">
+              <span class="badge-num">15+</span>
+              <span class="badge-lbl">Years of Excellence</span>
+            </div>
+          </div>
+          <div class="about-card floating-card">
+            <div class="floating-icon">🏆</div>
+            <div>
+              <div class="floating-title">Award-Winning Quality</div>
+              <div class="floating-desc">ISO Certified Printing Studio</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content" id="about-content">
+          <div class="section-tag">About CCGraphics</div>
+          <h2 class="section-title">Your One-Stop <span class="gradient-text">Design & Printing</span> Partner</h2>
+          <p class="about-text">
+            CCGraphics, based in Palakkad, Kerala, is your one-stop destination for professional graphic design and
+            printing services. With years of experience in offset printing and digital graphics, we combine artistic
+            expertise with cutting-edge technology to deliver vibrant, durable results for businesses, events, and
+            marketing needs.
+          </p>
+          <p class="about-text">
+            Our mission is to solve your visual communication challenges – whether it's conceptualizing ideas, refining
+            designs through iterations, or producing large-scale prints like banners and signage.
+          </p>
+          <p class="about-text">
+            Located centrally in Palakkad, we prioritize customer satisfaction, quick turnarounds, and affordable
+            pricing to help local enterprises stand out.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-item" id="feat-1">
+              <div class="feature-icon">⚡</div>
+              <div>
+                <div class="feature-title">Quick Turnaround</div>
+                <div class="feature-desc">Same-day printing available</div>
+              </div>
+            </div>
+            <div class="feature-item" id="feat-2">
+              <div class="feature-icon">💎</div>
+              <div>
+                <div class="feature-title">Premium Quality</div>
+                <div class="feature-desc">720 dpi high-res prints</div>
+              </div>
+            </div>
+            <div class="feature-item" id="feat-3">
+              <div class="feature-icon">💰</div>
+              <div>
+                <div class="feature-title">Affordable Pricing</div>
+                <div class="feature-desc">Best value in Palakkad</div>
+              </div>
+            </div>
+            <div class="feature-item" id="feat-4">
+              <div class="feature-icon">🎨</div>
+              <div>
+                <div class="feature-title">Creative Expertise</div>
+                <div class="feature-desc">2D/3D motion graphics</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" id="about-cta">Start Your Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES SECTION
+  ============================================================ -->
+  <section class="section services-section" id="services">
+    <div class="services-bg-img">
+      <img src="images/services_bg.png" alt="" aria-hidden="true" />
+      <div class="services-bg-overlay"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-tag light">What We Do</div>
+        <h2 class="section-title light">Our <span class="gradient-text">Services</span></h2>
+        <p class="section-desc light">Comprehensive design and printing solutions tailored for every need</p>
+      </div>
+
+      <div class="services-grid" id="services-grid">
+
+        <div class="service-card" id="svc-1">
+          <div class="svc-icon-wrap">
+            <div class="svc-icon">🎨</div>
+          </div>
+          <h3 class="svc-title">Graphic Design</h3>
+          <p class="svc-desc">Custom logos, brochures, business cards, packaging, and branding visuals using tools for
+            2D/3D motion graphics.</p>
+          <ul class="svc-list">
+            <li>Logo & Brand Identity</li>
+            <li>Brochure & Flyer Design</li>
+            <li>Business Card Design</li>
+            <li>Packaging & Label Design</li>
+            <li>2D/3D Motion Graphics</li>
+          </ul>
+          <a href="#contact" class="svc-link" id="svc-1-link">Get Quote →</a>
+        </div>
+
+        <div class="service-card featured" id="svc-2">
+          <div class="featured-tag">Most Popular</div>
+          <div class="svc-icon-wrap">
+            <div class="svc-icon">🖨️</div>
+          </div>
+          <h3 class="svc-title">Offset Printing</h3>
+          <p class="svc-desc">High-volume, sharp prints for magazines, catalogs, flyers – cost-effective for bulk orders
+            with consistent quality.</p>
+          <ul class="svc-list">
+            <li>Magazines & Catalogs</li>
+            <li>Brochure Printing</li>
+            <li>Flyer & Pamphlet Printing</li>
+            <li>Bulk Order Discounts</li>
+            <li>Consistent Color Accuracy</li>
+          </ul>
+          <a href="#contact" class="svc-link" id="svc-2-link">Get Quote →</a>
+        </div>
+
+        <div class="service-card" id="svc-3">
+          <div class="svc-icon-wrap">
+            <div class="svc-icon">🖼️</div>
+          </div>
+          <h3 class="svc-title">Digital & Flex Printing</h3>
+          <p class="svc-desc">Quick small runs, banners, posters, vinyl stickers, and large-format signage up to 720 dpi
+            resolution.</p>
+          <ul class="svc-list">
+            <li>Flex Banners & Boards</li>
+            <li>Vinyl Stickers</li>
+            <li>Poster Printing</li>
+            <li>Large Format Signage</li>
+            <li>720 dpi Resolution</li>
+          </ul>
+          <a href="#contact" class="svc-link" id="svc-3-link">Get Quote →</a>
+        </div>
+
+        <div class="service-card" id="svc-4">
+          <div class="svc-icon-wrap">
+            <div class="svc-icon">✨</div>
+          </div>
+          <h3 class="svc-title">Specialty Printing</h3>
+          <p class="svc-desc">T-shirt graphics, ID cards, mugs, spiral binding, and promotional items like number plates
+            and flex boards.</p>
+          <ul class="svc-list">
+            <li>T-Shirt & Apparel Printing</li>
+            <li>ID Card & Pass Printing</li>
+            <li>Mug & Gift Printing</li>
+            <li>Spiral Binding</li>
+            <li>Number Plates & Flex Boards</li>
+          </ul>
+          <a href="#contact" class="svc-link" id="svc-4-link">Get Quote →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PORTFOLIO SECTION
+  ============================================================ -->
+  <section class="section portfolio-section" id="portfolio">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-tag">Our Work</div>
+        <h2 class="section-title">Featured <span class="gradient-text">Portfolio</span></h2>
+        <p class="section-desc">A glimpse of our creative excellence across print and design</p>
+      </div>
+
+      <div class="portfolio-filter" id="portfolio-filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="print" id="filter-print">Print</button>
+        <button class="filter-btn" data-filter="design" id="filter-design">Design</button>
+        <button class="filter-btn" data-filter="specialty" id="filter-specialty">Specialty</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+        <div class="portfolio-item" data-cat="design" id="port-1">
+          <img src="images/portfolio_brochure.png" alt="Brochure Design" class="port-img" />
+          <div class="port-overlay">
+            <div class="port-info">
+              <h4>Tri-Fold Brochure</h4>
+              <p>Graphic Design</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item wide" data-cat="print" id="port-2">
+          <img src="images/portfolio_banner.png" alt="Flex Banner Printing" class="port-img" />
+          <div class="port-overlay">
+            <div class="port-info">
+              <h4>Large Format Banner</h4>
+              <p>Flex Printing</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="design" id="port-3">
+          <img src="images/portfolio_bizcard.png" alt="Business Card Design" class="port-img" />
+          <div class="port-overlay">
+            <div class="port-info">
+              <h4>Premium Business Cards</h4>
+              <p>Offset Print</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item wide" data-cat="specialty" id="port-4">
+          <img src="images/portfolio_grid.png" alt="Print Portfolio Grid" class="port-img" />
+          <div class="port-overlay">
+            <div class="port-info">
+              <h4>Merchandise & Specialty</h4>
+              <p>Specialty Printing</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials" id="testimonials">
+        <div class="section-tag centered-tag">Client Testimonials</div>
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-card" id="testi-1">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"CCGraphics transformed our marketing materials – professional, vibrant, and on-time!
+              Best printing service in Palakkad without a doubt."</p>
+            <div class="testi-author">
+              <div class="author-avatar">RK</div>
+              <div>
+                <div class="author-name">Rajesh Kumar</div>
+                <div class="author-role">Retail Business Owner, Palakkad</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" id="testi-2">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Their flex banner printing quality is exceptional. The colors are so vivid and the
+              material is very durable. Highly recommend CCGraphics!"</p>
+            <div class="testi-author">
+              <div class="author-avatar">PM</div>
+              <div>
+                <div class="author-name">Priya Menon</div>
+                <div class="author-role">Event Coordinator, Kerala</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" id="testi-3">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"From logo design to offset printing our entire catalog – CCGraphics handled
+              everything perfectly. Quick turnaround at a great price!"</p>
+            <div class="testi-author">
+              <div class="author-avatar">AS</div>
+              <div>
+                <div class="author-name">Arun Sasi</div>
+                <div class="author-role">Startup Founder, Palakkad</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA BANNER
+  ============================================================ -->
+  <section class="cta-banner" id="cta-banner">
+    <div class="cta-bg"></div>
+    <div class="container cta-inner">
+      <h2 class="cta-title">Ready to bring your vision to life?</h2>
+      <p class="cta-desc">Get a free consultation and quote for any design or printing project. No obligation, no
+        hassle.</p>
+      <a href="#contact" class="btn btn-primary btn-lg btn-white" id="cta-banner-btn">Get Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Contact <span class="gradient-text">CCGraphics</span></h2>
+        <p class="section-desc">We'd love to hear about your project. Reach out for a free quote.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info" id="contact-info">
+          <div class="info-card" id="info-addr">
+            <div class="info-icon">📍</div>
+            <div>
+              <div class="info-label">Our Location</div>
+              <div class="info-value">Near Town Square, Main Road<br />Palakkad, Kerala 678001</div>
+            </div>
+          </div>
+          <div class="info-card" id="info-phone">
+            <div class="info-icon">📞</div>
+            <div>
+              <div class="info-label">Phone</div>
+              <div class="info-value"><a href="tel:+919876543210">+91 98765 43210</a></div>
+            </div>
+          </div>
+          <div class="info-card" id="info-email">
+            <div class="info-icon">✉️</div>
+            <div>
+              <div class="info-label">Email</div>
+              <div class="info-value"><a href="mailto:info@ccgraphics.in">info@ccgraphics.in</a></div>
+            </div>
+          </div>
+          <div class="info-card" id="info-hours">
+            <div class="info-icon">🕐</div>
+            <div>
+              <div class="info-label">Working Hours</div>
+              <div class="info-value">Monday – Saturday<br />9:00 AM – 7:00 PM</div>
+            </div>
+          </div>
+
+          <div class="social-links" id="social-links">
+            <a href="#" class="social-btn" id="social-fb" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="#" class="social-btn" id="social-ig" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="#" class="social-btn" id="social-wa" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name *</label>
+              <input type="text" id="fname" name="fname" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service" name="service">
+              <option value="">Select a service…</option>
+              <option value="graphic-design">Graphic Design</option>
+              <option value="offset-printing">Offset Printing</option>
+              <option value="flex-printing">Digital & Flex Printing</option>
+              <option value="specialty">Specialty Printing</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Details *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe your project requirements…"
+              required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit">Send Message &amp; Get Quote</button>
+          <p class="form-note">✓ Free consultation for all projects. We'll respond within 24 hours.</p>
+
+          <!-- Success Message -->
+          <div class="form-success" id="form-success">
+            <div class="success-icon">✅</div>
+            <div class="success-msg">
+              <strong>Message Sent!</strong> We'll contact you within 24 hours.
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- Google Maps Embed -->
+      <div class="map-wrap" id="map-wrap">
+        <div class="map-header">
+          <h3>Find Us in Palakkad</h3>
+          <p>We're centrally located for easy access</p>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31275.54673823534!2d76.63481655!3d10.77487395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba86d06870958df%3A0xaef6e6ef7c6e4f9a!2sPalakkad%2C%20Kerala!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="CCGraphics Location – Palakkad, Kerala" id="google-map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo" id="footer-logo">
+            <div class="logo-icon">CC</div>
+            <div class="logo-text">
+              <span class="logo-main">CCGraphics</span>
+              <span class="logo-sub">Design & Print Studio</span>
+            </div>
+          </a>
+          <p class="footer-desc">Palakkad's trusted destination for premium graphic design and printing services since
+            2010.</p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home" id="flink-home">Home</a></li>
+            <li><a href="#about" id="flink-about">About Us</a></li>
+            <li><a href="#services" id="flink-services">Services</a></li>
+            <li><a href="#portfolio" id="flink-portfolio">Portfolio</a></li>
+            <li><a href="#contact" id="flink-contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services" id="flink-design">Graphic Design</a></li>
+            <li><a href="#services" id="flink-offset">Offset Printing</a></li>
+            <li><a href="#services" id="flink-flex">Flex Printing</a></li>
+            <li><a href="#services" id="flink-specialty">Specialty Items</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links contact-list">
+            <li>📍 Palakkad, Kerala 678001</li>
+            <li>📞 <a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li>✉️ <a href="mailto:info@ccgraphics.in">info@ccgraphics.in</a></li>
+            <li>🕐 Mon–Sat: 9 AM – 7 PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2024 CCGraphics. All Rights Reserved. | Palakkad, Kerala</p>
+        <p>Crafted with ❤️ for local businesses</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
